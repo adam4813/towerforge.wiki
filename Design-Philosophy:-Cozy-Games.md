@@ -331,6 +331,61 @@ In a cozy game, trust is paramount. Instead of aggressive anti-cheat:
 
 ---
 
+## Community Safety & Services (Implemented Oct 2025)
+
+### Fire & Police as Community Features
+
+Fire and police services have been implemented as **safety and community features**, not punitive mechanics. This aligns with cozy game principles by addressing fundamental human needs (safety, security) while maintaining player agency and gentleness.
+
+**Implementation:**
+- **Municipal Services Staff:** Firefighters and security officers are hiring options, not mandatory
+- **Gentle Consequences:** 
+  - Crimes reduce visitor satisfaction (gentle nudge)
+  - Fires are isolated incidents, not cascading disasters
+  - Once resolved, facilities resume normal operation
+  - No financial penalties or failure states
+- **Optional Gameplay:** Players can choose to hire/ignore municipal services
+- **Cozy Framing:** Services reinforce the tower as a cared-for, protected community
+
+**Example Events (Lua-modded):**
+- Shoplifting: "A shoplifter was stopped by security!" (satisfaction -5%, optional response)
+- Fire: "A small fire in the kitchen has been contained." (facility cleaned, no lasting damage)
+- Emergency Response: Specialized staff like building inspectors and night custodians handle crises
+
+**Why This Works Cozy:**
+✅ Addresses safety concerns without being punitive  
+✅ Reinforces community and protection  
+✅ Player chooses level of engagement  
+✅ Failures are manageable and recoverable  
+✅ Emergent storytelling ("Security arrested a shoplifter!")  
+
+---
+
+## Facility Management Depth (Implemented Oct 2025)
+
+### Interconnected Systems for Organic Gameplay
+
+All facility systems implemented in October 2025 work together to create **emergent, cozy management gameplay**:
+
+**Core Systems:**
+1. **Maintenance & Cleanliness** - Facilities need care (gentle nudges if neglected)
+2. **Staff Management** - Janitors and maintenance workers keep things running
+3. **Visitor Satisfaction** - Needs drive behavior; clean, maintained facilities = happy visitors
+4. **Adjacency Effects** - Thoughtful placement rewarded (restaurant + entertainment = thriving)
+5. **Upgrades & Themes** - Player expression and creativity
+6. **Lua Modding** - Custom staff roles, events, and behaviors
+
+**Cozy Alignment:**
+- All systems are **optional and automatable** (no forced micromanagement)
+- Failures are **gentle nudges**, not spirals (dirtiness reduces satisfaction, not revenue)
+- Systems **reward thoughtfulness**, not perfection
+- **Emergent stories**: "Janitor cleaned the theater!" "Security stopped a shoplifter!"
+- **Player agency**: Choose automation level, hiring, priorities
+
+**How They Work Together:**
+
+---
+
 ## Tone & Voice
 
 ### **In Game**
