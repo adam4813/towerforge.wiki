@@ -7,7 +7,9 @@
 4. [Feature Framework](#feature-framework)
 5. [What We Avoid](#what-we-avoid)
 6. [Multiplayer Vision](#multiplayer-vision)
-7. [References](#references)
+7. [Community Safety & Services](#community-safety-&-services)
+8. [Facility Management Depth](#facility-management-depth)
+9. [References](#references)
 
 ---
 
@@ -331,7 +333,7 @@ In a cozy game, trust is paramount. Instead of aggressive anti-cheat:
 
 ---
 
-## Community Safety & Services (Implemented Oct 2025)
+## Community Safety & Services
 
 ### Fire & Police as Community Features
 
@@ -361,7 +363,7 @@ Fire and police services have been implemented as **safety and community feature
 
 ---
 
-## Facility Management Depth (Implemented Oct 2025)
+## Facility Management Depth
 
 ### Interconnected Systems for Organic Gameplay
 
